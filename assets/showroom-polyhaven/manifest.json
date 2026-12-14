@@ -1,0 +1,318 @@
+{
+  "source": "Poly Haven",
+  "license": "CC0-1.0",
+  "assetLicensePolicy": "https://polyhaven.com/license",
+  "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt",
+  "retrievedAt": "2026-09-08",
+  "assets": [
+    {
+      "id": "modern_coffee_table_01",
+      "name": "Modern Coffee Table 01",
+      "author": {
+        "Amin": "All"
+      },
+      "sourceURL": "https://polyhaven.com/a/modern_coffee_table_01",
+      "apiURL": "https://api.polyhaven.com/files/modern_coffee_table_01",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "potted_plant_01",
+      "name": "Potted Plant 01",
+      "author": {
+        "Rico Cilliers": "All"
+      },
+      "sourceURL": "https://polyhaven.com/a/potted_plant_01",
+      "apiURL": "https://api.polyhaven.com/files/potted_plant_01",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "wood_floor",
+      "name": "Wood Floor",
+      "author": {
+        "Dimitrios Savva": "All"
+      },
+      "sourceURL": "https://polyhaven.com/a/wood_floor",
+      "apiURL": "https://api.polyhaven.com/files/wood_floor",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "plastered_wall_04",
+      "name": "Plastered Wall 04",
+      "author": {
+        "Rob Tuytel": "All"
+      },
+      "sourceURL": "https://polyhaven.com/a/plastered_wall_04",
+      "apiURL": "https://api.polyhaven.com/files/plastered_wall_04",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "fabric_pattern_07",
+      "name": "Fabric Pattern 07",
+      "author": {
+        "Rob Tuytel": "All"
+      },
+      "sourceURL": "https://polyhaven.com/a/fabric_pattern_07",
+      "apiURL": "https://api.polyhaven.com/files/fabric_pattern_07",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "Sofa_01",
+      "name": "Sofa 01",
+      "author": {
+        "Kirill Sannikov": "All"
+      },
+      "sourceURL": "https://polyhaven.com/a/Sofa_01",
+      "apiURL": "https://api.polyhaven.com/files/Sofa_01",
+      "license": "CC0-1.0"
+    }
+  ],
+  "files": [
+    {
+      "asset": "modern_coffee_table_01",
+      "path": "modern_coffee_table_01/modern_coffee_table_01_1k.gltf",
+      "sourceURL": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modern_coffee_table_01/modern_coffee_table_01_1k.gltf",
+      "bytes": 2771,
+      "sha256": "a35d811da4c174d0c888f23353dda21501763dbf5505c66f57fef4b3f613e50c",
+      "upstreamMD5": "f1c079ab5bc307630258cf3b40910511",
+      "modified": false
+    },
+    {
+      "asset": "modern_coffee_table_01",
+      "path": "modern_coffee_table_01/modern_coffee_table_01.bin",
+      "sourceURL": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modern_coffee_table_01/modern_coffee_table_01.bin",
+      "bytes": 154864,
+      "sha256": "b8fe0d49041b879a5d5962685a39e3daf009679f7b6a88ced1347e6dc6c0851e",
+      "upstreamMD5": "6e8f65bff935af308eab9eff062f6daa",
+      "modified": false
+    },
+    {
+      "asset": "modern_coffee_table_01",
+      "path": "modern_coffee_table_01/textures/modern_coffee_table_01_rough_1k.jpg",
+      "sourceURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_coffee_table_01/modern_coffee_table_01_rough_1k.jpg",
+      "bytes": 403959,
+      "sha256": "8013b48b0ebb845907f840afcae9cbc915a5205ac82ed99cbba31771febacb0f",
+      "upstreamMD5": "6ccbc448fa0e2bed32eac52511e84e2c",
+      "modified": false
+    },
+    {
+      "asset": "modern_coffee_table_01",
+      "path": "modern_coffee_table_01/textures/modern_coffee_table_01_diff_1k.jpg",
+      "sourceURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_coffee_table_01/modern_coffee_table_01_diff_1k.jpg",
+      "bytes": 410569,
+      "sha256": "069b89dd3ef03ddcbb7b2e6a124b1903aa7848394509121aa19f87bd0ef0218c",
+      "upstreamMD5": "356014e027b59c21b3c99ac112e645f9",
+      "modified": false
+    },
+    {
+      "asset": "modern_coffee_table_01",
+      "path": "modern_coffee_table_01/textures/modern_coffee_table_01_nor_gl_1k.jpg",
+      "sourceURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_coffee_table_01/modern_coffee_table_01_nor_gl_1k.jpg",
+      "bytes": 359134,
+      "sha256": "43e0d317d0f8418b130c0058c645225ee83b808b1dc0e5e7236bead3bdd77139",
+      "upstreamMD5": "d263e6131abc518760d6771390bc5066",
+      "modified": false
+    },
+    {
+      "asset": "potted_plant_01",
+      "path": "potted_plant_01/potted_plant_01_1k.gltf",
+      "sourceURL": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/potted_plant_01/potted_plant_01_1k.gltf",
+      "bytes": 7969,
+      "sha256": "23b30294407684b02f14800d6685bd8938da5d2111e17753ac8dd3c37d8c88a0",
+      "upstreamMD5": "199e9e3d68f5447142db4066d60ae3f0",
+      "modified": false
+    },
+    {
+      "asset": "potted_plant_01",
+      "path": "potted_plant_01/textures/potted_plant_01_pot_rough_1k.jpg",
+      "sourceURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_01/potted_plant_01_pot_rough_1k.jpg",
+      "bytes": 173192,
+      "sha256": "1256199fe3a88a0534bcd4c8bf141cfa9a28b68fce3f286193d0713796fd8561",
+      "upstreamMD5": "8f2e400f94843a9239229bfe99d16688",
+      "modified": false
+    },
+    {
+      "asset": "potted_plant_01",
+      "path": "potted_plant_01/textures/potted_plant_01_leaves_nor_gl_1k.jpg",
+      "sourceURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_01/potted_plant_01_leaves_nor_gl_1k.jpg",
+      "bytes": 177105,
+      "sha256": "2faa756e0ee2b8341c752b283b93599157bf56f4083a9f61b825cdfa0c7138ff",
+      "upstreamMD5": "0a7ea996bb2a4e9e19a5299a5b654406",
+      "modified": false
+    },
+    {
+      "asset": "potted_plant_01",
+      "path": "potted_plant_01/textures/potted_plant_01_pot_diff_1k.jpg",
+      "sourceURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_01/potted_plant_01_pot_diff_1k.jpg",
+      "bytes": 204900,
+      "sha256": "51c9d80e8abe585bd3dbcebe7cba1d3ed1a22b137c7cb66baf0e462c08dca312",
+      "upstreamMD5": "67114dcd68232a6da88c627e144e65c4",
+      "modified": false
+    },
+    {
+      "asset": "potted_plant_01",
+      "path": "potted_plant_01/potted_plant_01.bin",
+      "sourceURL": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/potted_plant_01/potted_plant_01.bin",
+      "bytes": 5345188,
+      "sha256": "a8dd1f7ce75f50dc25bbedc20809da02ee4193815c155b883a329925fa5548f7",
+      "upstreamMD5": "18377bd8d99b20a8d5fc5cf03cbf94b2",
+      "modified": false
+    },
+    {
+      "asset": "potted_plant_01",
+      "path": "potted_plant_01/textures/potted_plant_01_leaves_rough_1k.jpg",
+      "sourceURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_01/potted_plant_01_leaves_rough_1k.jpg",
+      "bytes": 91706,
+      "sha256": "765e3bd1bfdad39dd0d1cd755eafd1f9f1d46cbbb6013988cbfd1197de27a1f9",
+      "upstreamMD5": "6251bfd59ced0360c16d9c286adbb131",
+      "modified": false
+    },
+    {
+      "asset": "potted_plant_01",
+      "path": "potted_plant_01/textures/potted_plant_01_pot_nor_gl_1k.jpg",
+      "sourceURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_01/potted_plant_01_pot_nor_gl_1k.jpg",
+      "bytes": 200349,
+      "sha256": "ec02e51751e0822d229d48bea1373b06e2675c3725ff04fd1f87ac516719e620",
+      "upstreamMD5": "7388c8cba421175fd70969df077988a1",
+      "modified": false
+    },
+    {
+      "asset": "potted_plant_01",
+      "path": "potted_plant_01/textures/potted_plant_01_leaves_diff_1k.jpg",
+      "sourceURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_01/potted_plant_01_leaves_diff_1k.jpg",
+      "bytes": 124730,
+      "sha256": "b73891a0a606e139d0fcdd9e6fe503cd1210be3fc9c55fbd033941288231ccaa",
+      "upstreamMD5": "8cbaaa24c18c61be4201c473773dbffc",
+      "modified": false
+    },
+    {
+      "asset": "wood_floor",
+      "path": "wood_floor/color.jpg",
+      "sourceURL": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_floor/wood_floor_diff_1k.jpg",
+      "bytes": 734493,
+      "sha256": "2a1c07687b6dbb214c4b9213739c6d92d425f1f0fc8ab3ac157f105d78240789",
+      "upstreamMD5": "b7e927d2bf2f8f103820ff3890c8407c",
+      "modified": false
+    },
+    {
+      "asset": "wood_floor",
+      "path": "wood_floor/normal.jpg",
+      "sourceURL": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_floor/wood_floor_nor_gl_1k.jpg",
+      "bytes": 423303,
+      "sha256": "452247f0d0d1b7fc7f8324ff3b6ed60bcc6de1405f4284eeb8d9bce90d4939c2",
+      "upstreamMD5": "620f174d2c09b579c5d02d37b2106668",
+      "modified": false
+    },
+    {
+      "asset": "wood_floor",
+      "path": "wood_floor/roughness.jpg",
+      "sourceURL": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_floor/wood_floor_rough_1k.jpg",
+      "bytes": 527754,
+      "sha256": "061f1e1293251b2d28c76e3fac1ea9452b0e8648bb8f9b3728e09db386166e5c",
+      "upstreamMD5": "36146634f1dbd1bc30cd071857584c10",
+      "modified": false
+    },
+    {
+      "asset": "plastered_wall_04",
+      "path": "plastered_wall_04/color.jpg",
+      "sourceURL": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall_04/plastered_wall_04_diff_1k.jpg",
+      "bytes": 299230,
+      "sha256": "52d789111bbe93d311c22e49d28b56256593c8f84c75742642403da857a36503",
+      "upstreamMD5": "3a45e9e3ff0c6aa179371dff02bded1f",
+      "modified": false
+    },
+    {
+      "asset": "plastered_wall_04",
+      "path": "plastered_wall_04/normal.jpg",
+      "sourceURL": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall_04/plastered_wall_04_nor_gl_1k.jpg",
+      "bytes": 427268,
+      "sha256": "c0a41dc06e33072ec1156d89f3bd4b481a479616791d4e9df6c5ee7b3283db82",
+      "upstreamMD5": "f18e649235bb688732fb0ef1d61a5286",
+      "modified": false
+    },
+    {
+      "asset": "plastered_wall_04",
+      "path": "plastered_wall_04/roughness.jpg",
+      "sourceURL": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall_04/plastered_wall_04_rough_1k.jpg",
+      "bytes": 243061,
+      "sha256": "76587f1a3cf6bc009caaf3d1d7651ee52359e43ce91bf52e8a3ed07cff9db623",
+      "upstreamMD5": "66c89044921accf705665e4ea9ba1d66",
+      "modified": false
+    },
+    {
+      "asset": "fabric_pattern_07",
+      "path": "fabric_pattern_07/normal.jpg",
+      "sourceURL": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fabric_pattern_07/fabric_pattern_07_nor_gl_1k.jpg",
+      "bytes": 828071,
+      "sha256": "f6955bbdead9f023f2357f6f8808ed49627d10882cd2a3cb6b5a5ace155abc45",
+      "upstreamMD5": "cdbbc2ebe5d75f6edd66ba090f3be49f",
+      "modified": false
+    },
+    {
+      "asset": "fabric_pattern_07",
+      "path": "fabric_pattern_07/roughness.jpg",
+      "sourceURL": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fabric_pattern_07/fabric_pattern_07_rough_1k.jpg",
+      "bytes": 488744,
+      "sha256": "3d90ac40b5c32a15649cc8525b7eeed133ea46b63a0e3eae5e34911d5c967e3a",
+      "upstreamMD5": "28f47eb9de3e4ebe1dc519f601335fc4",
+      "modified": false
+    },
+    {
+      "asset": "Sofa_01",
+      "path": "Sofa_01/Sofa_01_1k.gltf",
+      "sourceURL": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/Sofa_01/Sofa_01_1k.gltf",
+      "bytes": 2636,
+      "sha256": "dc9d331a24fc8994606ae5a283826cb28feb3166782f59d006d0f10cc92cc830",
+      "upstreamMD5": "b5f8106d38a9e8dcb52b883663bbeed1",
+      "modified": false
+    },
+    {
+      "asset": "Sofa_01",
+      "path": "Sofa_01/textures/Sofa_01_diff_1k.jpg",
+      "sourceURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Sofa_01/Sofa_01_diff_1k.jpg",
+      "bytes": 134925,
+      "sha256": "1772047e7887a9ec44878e0720eda0829abfa744dec6ca03b492a31c4dc51cab",
+      "upstreamMD5": "a4d07c6c0fd696cb6fa4bd5bad1debc3",
+      "modified": false
+    },
+    {
+      "asset": "Sofa_01",
+      "path": "Sofa_01/textures/Sofa_01_nor_gl_1k.jpg",
+      "sourceURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Sofa_01/Sofa_01_nor_gl_1k.jpg",
+      "bytes": 154517,
+      "sha256": "1d89009f9fba3b6967d63cb718606b3049d2423bc031da12ee228718a0571e84",
+      "upstreamMD5": "7e4aca2b86e09375d25182c7bd4580db",
+      "modified": false
+    },
+    {
+      "asset": "Sofa_01",
+      "path": "Sofa_01/Sofa_01.bin",
+      "sourceURL": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/Sofa_01/Sofa_01.bin",
+      "bytes": 111264,
+      "sha256": "c8af86de6db09a6d49703e0e51cf8acafa23fb2ee945e66a48225dced3a154e1",
+      "upstreamMD5": "77b6d42bd17eed825d5d65c769c71f0c",
+      "modified": false
+    },
+    {
+      "asset": "Sofa_01",
+      "path": "Sofa_01/textures/Sofa_01_arm_1k.jpg",
+      "sourceURL": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Sofa_01/Sofa_01_arm_1k.jpg",
+      "bytes": 114593,
+      "sha256": "fc5db69e4cf5cf9f881b2d134fae69c4e3b1a96378f131752ef48060bf0c5e39",
+      "upstreamMD5": "c7b757edd1f5fb506341be0063b9a3eb",
+      "modified": false
+    }
+  ],
+  "totalRuntimeAssetBytes": 12146295,
+  "runtimeNetwork": "local files only",
+  "textureResolution": "1K, source files retained without image edits",
+  "notes": [
+    "Sofa_01 selected after evaluating sofa_02/sofa_03; rejected assets remain only in build audit, not runtime.",
+    "Fabric uses only CC0 source normal and roughness with a neutral material colour; red diffuse is not shipped."
+  ],
+  "licenseFile": {
+    "path": "CC0-1.0.txt",
+    "sourceURL": "https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt",
+    "bytes": 7048,
+    "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+  }
+}

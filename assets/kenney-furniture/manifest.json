@@ -1,0 +1,73 @@
+{
+  "assetPack": "Kenney Furniture Kit",
+  "archiveLicenseVersion": "2.0 (as stated in bundled License.txt)",
+  "publisherPageRelease": "1.0 / 2018 (page label differs from archive License.txt)",
+  "author": "Kenney",
+  "license": "CC0-1.0",
+  "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "sourceURL": "https://kenney.nl/assets/furniture-kit",
+  "downloadURL": "https://kenney.nl/media/pages/assets/furniture-kit/440e0608a4-1677580847/kenney_furniture-kit.zip",
+  "downloadedAt": "2026-09-07",
+  "archiveBytes": 5130729,
+  "archiveSHA256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+  "runtimeNetwork": "local files only",
+  "files": [
+    {
+      "path": "lampRoundFloor.glb",
+      "bytes": 6600,
+      "sha256": "50fe1b5b588edf15bfa9cc880f71a02a4fda6036350b24733d0ef4de5cc5e908",
+      "sourceMember": "Models/GLTF format/lampRoundFloor.glb",
+      "modified": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 614,
+      "sha256": "bc0de1a0742cb490f9ed4bae0bd284286ebb27e23149b9917c7d8c0d590b8b29",
+      "sourceMember": "License.txt",
+      "modified": false
+    },
+    {
+      "path": "loungeDesignSofa.glb",
+      "bytes": 9128,
+      "sha256": "b4f4e6850118e409da301df678228c703b6ac02e94fbb9dbde61543af817fa53",
+      "sourceMember": "Models/GLTF format/loungeDesignSofa.glb",
+      "modified": false
+    },
+    {
+      "path": "pottedPlant.glb",
+      "bytes": 7576,
+      "sha256": "5b760eda2766f75fda36b2c5df652a1662f82981ef64cd8fa7fe7bcd386b3a15",
+      "sourceMember": "Models/GLTF format/pottedPlant.glb",
+      "modified": false
+    },
+    {
+      "path": "tableCoffee.glb",
+      "bytes": 8256,
+      "sha256": "e38bea760fbd514efbb75528d09b4752c91af44677bbb97e6d4386c263525179",
+      "sourceMember": "Models/GLTF format/tableCoffee.glb",
+      "modified": false
+    }
+  ],
+  "loader": [
+    {
+      "path": "../../vendor/GLTFLoader.js",
+      "version": "Three.js r180 / 0.180.0",
+      "license": "MIT",
+      "sourceURL": "https://raw.githubusercontent.com/mrdoob/three.js/r180/examples/jsm/loaders/GLTFLoader.js",
+      "bytes": 114732,
+      "sha256": "adbbafe8ce40416525b6be0ee5cac0d3782482bcf0122c8ca8ec1ffa77d3440b",
+      "modification": "Only relative BufferGeometryUtils import adapted to local vendor directory",
+      "licenseFile": "../../vendor/THREE-LICENSE.txt"
+    },
+    {
+      "path": "../../vendor/BufferGeometryUtils.js",
+      "version": "Three.js r180 / 0.180.0",
+      "license": "MIT",
+      "sourceURL": "https://raw.githubusercontent.com/mrdoob/three.js/r180/examples/jsm/utils/BufferGeometryUtils.js",
+      "bytes": 35539,
+      "sha256": "fda7e946b8e0b5ab39b779206589e7a1079a22eb24efb89d7223e03fdfb1f751",
+      "modification": "Unmodified",
+      "licenseFile": "../../vendor/THREE-LICENSE.txt"
+    }
+  ]
+}

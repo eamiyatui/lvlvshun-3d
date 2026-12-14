@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="data:,">
+  <title>铝铝顺 · 门型设计</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body>
+  <script>if(new URLSearchParams(location.search).get('embedded')==='1')document.body.classList.add('embedded-preview');</script>
+  <header class="app-header">
+    <div class="brand"><span class="brand-icon" aria-hidden="true">铝</span><strong>铝铝顺</strong></div>
+  </header>
+  <main class="workspace">
+    <aside class="sidebar" aria-label="门型配置">
+      <nav class="config-nav" aria-label="配置分区"><button type="button" data-config-jump="configuration-section">门型</button><button type="button" data-config-jump="appearance-section">款式</button><button type="button" data-config-jump="material-section">材质</button></nav>
+      <section class="control-section configuration-section"><h2>门型</h2>
+        <div class="door-types" role="group" aria-label="开启类别">
+          <button type="button" class="type-card" data-type="single" aria-pressed="false"><svg viewBox="0 0 52 54" aria-hidden="true"><path d="M10 49V5h32v44M14 48V9h24v39M31 27v7"/></svg><span>单开门</span></button>
+          <button type="button" class="type-card active" data-type="double" aria-pressed="true"><svg viewBox="0 0 52 54" aria-hidden="true"><path d="M5 49V5h42v44M9 48V9h34v39M26 9v39M22 27v7M30 27v7"/></svg><span>双开门</span></button>
+          <button type="button" class="type-card" data-type="asymmetric" aria-pressed="false"><svg viewBox="0 0 52 54" aria-hidden="true"><path d="M5 49V5h42v44M9 48V9h34v39M32 9v39M28 27v7M36 27v7"/></svg><span>子母门</span></button>
+          <button type="button" class="type-card" data-type="sliding" aria-pressed="false"><svg viewBox="0 0 52 54" aria-hidden="true"><path d="M4 49V5h44v44M8 46V9h21v37M23 44V11h21v33M5 49h43M11 29h13m-5-5 5 5-5 5"/></svg><span>推拉门</span></button>
+          <button type="button" class="type-card" data-type="folding" aria-pressed="false"><svg viewBox="0 0 52 54" aria-hidden="true"><path d="M3 49V5h46v44M7 44V10l10 7v31L7 44m10-27 7-7v34l-7 4M45 44V10l-10 7v31l10-4m-10-27-7-7v34l7 4M3 49h46"/></svg><span>折叠门</span></button>
+        </div>
+        <label id="configuration-row" class="select-label" for="configuration">组合<select id="configuration"></select></label>
+      </section>
+      <section class="control-section appearance-section"><h2>款式 <small id="style-count"></small></h2>
+        <label class="select-label target-label" for="leaf-target">应用到<select id="leaf-target"><option value="all">全部门扇</option></select></label>
+        <div class="style-filters" role="group" aria-label="款式分类"><button type="button" data-style-category="all" aria-pressed="true">全部</button><button type="button" data-style-category="board" aria-pressed="false">板式造型</button><button type="button" data-style-category="grid" aria-pressed="false">通透分格</button></div>
+        <div id="style-library" class="style-library" role="group" aria-label="门扇款式"></div>
+        <label id="division-row" class="select-label" for="decoration">分格细节<select id="decoration"><option value="" disabled>多种分格</option><option value="minimal">极简整面</option><option value="crossbar">一道横档</option><option value="grid" selected>四格分隔</option></select></label>
+        <button type="button" id="mirror-style" class="mirror-button" disabled><span aria-hidden="true">↔</span> 左右镜像</button>
+      </section>
+      <section class="control-section material-section"><h2>材质 <small id="finish-count"></small></h2>
+        <div class="range-label">型材颜色 <output id="color-name">曜石黑</output></div>
+        <div class="style-filters finish-filters" role="group" aria-label="配色分类"><button type="button" data-finish-group="all" aria-pressed="true">全部</button><button type="button" data-finish-group="classic" aria-pressed="false">经典</button><button type="button" data-finish-group="color" aria-pressed="false">设计色</button><button type="button" data-finish-group="wood" aria-pressed="false">木纹</button></div>
+        <div id="finish-library" class="finish-library" role="group" aria-label="型材颜色"></div>
+        <label class="select-label" for="glass">玻璃效果<select id="glass"></select></label>
+      </section>
+    </aside>
+    <div class="preview-column">
+      <div class="view-tools" role="group" aria-label="视角与展示工具"><button id="view-front" class="selected" title="正面尺寸">正面</button><button id="view-perspective" title="立体视角">立体</button><button id="fit-view" title="适合画面">适合</button><button id="snapshot" title="保存图片">保存</button><span class="tool-divider"></span><button type="button" data-view-panel="scene" aria-expanded="false" aria-controls="scene-panel">场景</button><button type="button" data-view-panel="hardware" aria-expanded="false" aria-controls="hardware-panel">锁具</button><button type="button" data-view-panel="detail" aria-expanded="false" aria-controls="detail-panel">材质</button></div>
+    <section id="stage" class="stage" aria-label="交互式三维预览">
+      <div class="stage-title" data-static-only><h2 id="model-title">双开门</h2></div>
+      <section id="scene-panel" class="floating-panel scene-section" data-floating-panel="scene" aria-label="场景与灯光设置" hidden>
+        <div class="floating-heading"><h3>场景与灯光</h3><button type="button" data-close-panel aria-label="关闭场景与灯光">×</button></div>
+        <label class="scene-toggle" for="showroom"><span><strong>样板间</strong><small id="scene-status"></small></span><input type="checkbox" id="showroom" role="switch"><span class="switch-track" aria-hidden="true"></span></label>
+        <div class="option-label">灯光</div><div id="lighting-options" class="panel-options" role="group" aria-label="灯光氛围"></div>
+      </section>
+      <section id="hardware-panel" class="floating-panel" data-floating-panel="hardware" aria-label="锁具设置" hidden>
+        <div class="floating-heading"><h3>锁具样式</h3><button type="button" data-close-panel aria-label="关闭锁具设置">×</button></div>
+        <div id="hardware-options" class="panel-options hardware-options" role="group" aria-label="锁具样式"></div>
+        <label class="select-label hardware-color-row" for="hardware-plate-color">锁板颜色<span><i id="hardware-plate-swatch" class="hardware-swatch" aria-hidden="true"></i><select id="hardware-plate-color"></select></span></label>
+        <label class="select-label hardware-color-row" for="hardware-handle-color">拉手颜色<span><i id="hardware-handle-swatch" class="hardware-swatch" aria-hidden="true"></i><select id="hardware-handle-color"></select></span></label>
+        <label class="select-label" for="lock-height">锁高（距地）<span><input id="lock-height" type="number" min="700" max="1400" step="10" value="1000"> mm</span></label>
+      </section>
+      <section id="detail-panel" class="floating-panel" data-floating-panel="detail" aria-label="材质近景" hidden>
+        <div class="floating-heading"><h3>材质细看 · <span id="detail-finish-name"></span></h3><button type="button" data-close-panel aria-label="关闭材质近景">×</button></div>
+        <div id="material-detail-canvas" class="material-detail-canvas"></div>
+      </section>
+      <div id="canvas-host"></div>
+      <svg id="dimension-overlay" aria-hidden="true"><path id="width-line"/><path id="height-line"/><path id="lock-line"/><rect id="width-bg" rx="5"/><rect id="height-bg" rx="5"/><rect id="lock-bg" rx="5"/><text id="width-text"/><text id="height-text"/><text id="lock-text"/></svg>
+      <div id="interaction-hotspots" aria-hidden="true"></div>
+      <div id="load-message" class="loading" role="status">加载中…</div>
+      <div id="error-message" class="error-message" role="alert" hidden></div>
+    </section>
+    <div class="preview-actions">
+      <button id="play" class="play-button" aria-pressed="false" aria-label="播放" title="播放"><svg id="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5L19 12L8 19Z"/></svg></button>
+      <div hidden><label for="angle" id="motion-label">开门角度</label><output id="angle-value">0°</output><input id="angle" type="range" min="0" max="105" step="1" value="0" tabindex="-1" aria-hidden="true"></div>
+    </div>
+    <div class="preview-diagrams">
+      <section id="opening-preview" class="diagram-card" aria-label="门锁与开启方向示意">
+        <svg id="opening-map" viewBox="0 0 300 76" role="img" aria-label="室内室外及开门方向俯视示意"></svg>
+      </section>
+      <section id="track-preview" class="track-preview diagram-card" aria-label="轨道" hidden><svg id="track-map" role="img" aria-label="各门扇沿前后轨道移动的示意图"></svg></section>
+    </div>
+    </div>
+    <aside class="right-sidebar" aria-label="场景与开门演示">
+      <section class="control-section motion-section"><h2>开启</h2>
+        <label id="stack-side-row" class="select-label" for="stack-side"><span id="stack-side-label">收拢方向</span><select id="stack-side"><option value="right">向右收拢 →</option><option value="left">← 向左收拢</option></select></label>
+        <label id="single-opening-row" class="select-label" for="single-opening">开向<select id="single-opening"></select></label>
+        <label id="hinged-open-row" class="select-label" for="hinged-open-side">开向<select id="hinged-open-side"><option value="outward">向外开</option><option value="inward">向内开</option></select></label>
+      </section>
+      <section class="control-section size-section"><h2>尺寸 <small>mm</small></h2>
+        <label class="range-label" for="width">宽度 <span><output id="width-value">1600</output> mm</span></label>
+        <input id="width" type="range" min="1100" max="2400" step="10" value="1600">
+        <label class="range-label" for="height">高度 <span><output id="height-value">2200</output> mm</span></label>
+        <input id="height" type="range" min="1800" max="2800" step="10" value="2200">
+        <button type="button" id="reset-size" class="mirror-button">重置尺寸</button>
+      </section>
+    </aside>
+  </main>
+  <script type="module" src="./app.js"></script>
+  <script src="./web3d-visit.js?v=20260908" defer></script>
+</body>
+</html>

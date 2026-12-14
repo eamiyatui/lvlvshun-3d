@@ -1,0 +1,17 @@
+Ash Veneer - Poly Haven
+Author: Jenelle van Heerden
+Source: https://polyhaven.com/a/ash_veneer
+License: CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+https://polyhaven.com/license
+
+The three unmodified 1K JPEG texture assets in this folder were downloaded
+from the original Poly Haven asset URLs on 2026-09-08. CC0 permits commercial
+use, modification and redistribution. Attribution is not required, but the
+author and source are retained here. See docs/DOOR_FINISH_REFERENCES.md for
+original URLs, dimensions, file sizes and SHA256 verification.
+
+Files:
+ash_veneer_diff_1k.jpg - base color
+ash_veneer_nor_gl_1k.jpg - OpenGL normal
+ash_veneer_rough_1k.jpg - roughness

@@ -23,3 +23,7 @@ python -m http.server 8080 --bind 127.0.0.1
 | 渲染库与许可 | `vendor/` 下的 Three.js 及其许可证，`assets/` 各子目录中的素材授权与清单 |
 
 `web3d-visit.js` 仅在正式域名的 `/3d/` 页面启用访问统计。统计接口由官网项目提供。
+
+## 许可证
+
+本项目的原创代码使用 [MIT 许可证](LICENSE)。Three.js 沿用其[原许可证](vendor/THREE-LICENSE.txt)。材质、贴图和模型的作者与许可分别见 [木纹](assets/finishes-wood/LICENSE.txt)、[样板间](assets/showroom-polyhaven/manifest.json) 和 [家具](assets/kenney-furniture/LICENSE.txt) 随附说明。
